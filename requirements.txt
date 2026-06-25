@@ -1,0 +1,11 @@
+# Golómetro — Dependencias Python
+# Instalar con: pip install -r requirements.txt
+
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+xgboost>=2.0
+requests>=2.31
+pymc>=5.10
+pytensor>=2.18
