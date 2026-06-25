@@ -123,3 +123,4 @@ HTML generado con todos los datos embebidos
 - ~2 GB de RAM (para PyMC MCMC)
 - Conexión a internet (para descargar los CSVs)
 - Tiempo: 15–40 minutos en la primera ejecución
+# GOLOMETRO-PRUEBA1
